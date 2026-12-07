@@ -111,6 +111,17 @@ participates_in some &apos;disease couse&apos; and realizes some disease</rdfs:c
     
 
 
+    <!-- http://purl.obolibrary.org/obo/CLO_0000025 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0000025">
+        <obo:IAO_0000231 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000227"/>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/CLO_0000042"/>
+        <rdfs:label>obsolete mouse immortal cell line cell</rdfs:label>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/CLO_0000511 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0000511">
