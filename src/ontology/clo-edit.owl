@@ -33648,8 +33648,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0001145">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000019"/>
-        <obo:IAO_0000118>1A subscript(3)</obo:IAO_0000118>
-        <rdfs:label>1A subscript(3) cell</rdfs:label>
+        <obo:IAO_0000118>1A3</obo:IAO_0000118>
+        <rdfs:label>1A3 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: HB-8563</rdfs:seeAlso>
     </owl:Class>
     
@@ -34849,9 +34849,9 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CLO_0000002"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>24IA subscript(2) E subscript(2) E subscript(10) D subscript(5)</obo:IAO_0000118>
+        <obo:IAO_0000118>24IA2E2E10D5</obo:IAO_0000118>
         <rdfs:comment>disease: hybridoma</rdfs:comment>
-        <rdfs:label>24IA subscript(2) E subscript(2) E subscript(10) D subscript(5) cell</rdfs:label>
+        <rdfs:label>24IA2E2E10D5 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: HB-8049</rdfs:seeAlso>
     </owl:Class>
     
@@ -39918,9 +39918,9 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CLO_0000002"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>7C subscript(2) C subscript(5) C subscript(12)</obo:IAO_0000118>
+        <obo:IAO_0000118>7C2C5C12</obo:IAO_0000118>
         <rdfs:comment>disease: hybridoma</rdfs:comment>
-        <rdfs:label>7C subscript(2) C subscript(5) C subscript(12) cell</rdfs:label>
+        <rdfs:label>7C2C5C12 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: HB-8678</rdfs:seeAlso>
         <rdfs:seeAlso>HyperCLDB: cl5111</rdfs:seeAlso>
     </owl:Class>
@@ -49324,8 +49324,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0001903">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000019"/>
-        <obo:IAO_0000118>BCL subscript(1) clone 5B11b</obo:IAO_0000118>
-        <rdfs:label>BCL subscript(1) clone 5B11b cell</rdfs:label>
+        <obo:IAO_0000118>BCL1 clone 5B11b</obo:IAO_0000118>
+        <rdfs:label>BCL1 clone 5B11b cell</rdfs:label>
         <rdfs:seeAlso>ATCC: TIB-197</rdfs:seeAlso>
     </owl:Class>
     
@@ -53701,8 +53701,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>C subscript(2) C subscript(12)</obo:IAO_0000118>
-        <rdfs:label>C subscript(2) C subscript(12) cell</rdfs:label>
+        <obo:IAO_0000118>C2C12</obo:IAO_0000118>
+        <rdfs:label>C2C12 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CRL-1772</rdfs:seeAlso>
         <rdfs:seeAlso>HyperCLDB: cl563</rdfs:seeAlso>
     </owl:Class>
@@ -64606,9 +64606,9 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>CHO 1-15 subscript(500)</obo:IAO_0000118>
+        <obo:IAO_0000118>CHO 1-15 500</obo:IAO_0000118>
         <rdfs:comment>disease: produces human t-PA</rdfs:comment>
-        <rdfs:label>CHO 1-15 subscript(500) cell</rdfs:label>
+        <rdfs:label>CHO 1-15 500 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CRL-9606</rdfs:seeAlso>
     </owl:Class>
     
@@ -74410,9 +74410,9 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>DDT subscript(1) MF-2</obo:IAO_0000118>
+        <obo:IAO_0000118>DDT1 MF-2</obo:IAO_0000118>
         <rdfs:comment>disease: leiomyosarcoma</rdfs:comment>
-        <rdfs:label>DDT subscript(1) MF-2 cell</rdfs:label>
+        <rdfs:label>DDT1 MF-2 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CRL-1701</rdfs:seeAlso>
     </owl:Class>
     
@@ -74444,9 +74444,9 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>DDT subscript(1)-MF-2</obo:IAO_0000118>
+        <obo:IAO_0000118>DDT1-MF-2</obo:IAO_0000118>
         <rdfs:comment>disease: leiomyosarcoma</rdfs:comment>
-        <rdfs:label>DDT subscript(1)-MF-2 cell</rdfs:label>
+        <rdfs:label>DDT1-MF-2 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CRL-12051</rdfs:seeAlso>
     </owl:Class>
     
@@ -75888,9 +75888,9 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>DI TNC subscript(1)</obo:IAO_0000118>
+        <obo:IAO_0000118>DI TNC1</obo:IAO_0000118>
         <rdfs:comment>disease: SV40 transfected</rdfs:comment>
-        <rdfs:label>DI TNC subscript(1) cell</rdfs:label>
+        <rdfs:label>DI TNC1 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CRL-2005</rdfs:seeAlso>
     </owl:Class>
     
@@ -100099,8 +100099,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>GH subscript(4) C subscript(1)</obo:IAO_0000118>
-        <rdfs:label>GH subscript(4) C subscript(1) cell</rdfs:label>
+        <obo:IAO_0000118>GH4C1</obo:IAO_0000118>
+        <rdfs:label>GH4C1 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CCL-82.2</rdfs:seeAlso>
     </owl:Class>
     
@@ -232974,8 +232974,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>LLC-MK subscript(2)</obo:IAO_0000118>
-        <rdfs:label>LLC-MK subscript(2) cell</rdfs:label>
+        <obo:IAO_0000118>LLC-MK2</obo:IAO_0000118>
+        <rdfs:label>LLC-MK2 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CCL-7, CCL-7.1</rdfs:seeAlso>
         <rdfs:seeAlso>HyperCLDB: cl3214</rdfs:seeAlso>
         <rdfs:seeAlso>HyperCLDB: cl3220</rdfs:seeAlso>
@@ -233019,8 +233019,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>LLC-PK subscript(1)</obo:IAO_0000118>
-        <rdfs:label>LLC-PK subscript(1) cell</rdfs:label>
+        <obo:IAO_0000118>LLC-PK1</obo:IAO_0000118>
+        <rdfs:label>LLC-PK1 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CL-101</rdfs:seeAlso>
         <rdfs:seeAlso>HyperCLDB: cl3221</rdfs:seeAlso>
         <rdfs:seeAlso>MeSH: D018374</rdfs:seeAlso>
@@ -233064,8 +233064,8 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
                 </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>LLC-PK subscript(1A)</obo:IAO_0000118>
-        <rdfs:label>LLC-PK subscript(1A) cell</rdfs:label>
+        <obo:IAO_0000118>LLC-PK1A</obo:IAO_0000118>
+        <rdfs:label>LLC-PK1A cell</rdfs:label>
         <rdfs:seeAlso>ATCC: CL-101.1</rdfs:seeAlso>
     </owl:Class>
     
@@ -275893,9 +275893,9 @@ Possible mapping of &apos;raccoon&apos; via synonym of &apos;Procyon lotor&apos;
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CLO_0000002"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000118>R subscript(24)</obo:IAO_0000118>
+        <obo:IAO_0000118>R24</obo:IAO_0000118>
         <rdfs:comment>disease: hybridoma</rdfs:comment>
-        <rdfs:label>R subscript(24) cell</rdfs:label>
+        <rdfs:label>R24 cell</rdfs:label>
         <rdfs:seeAlso>ATCC: HB-8445</rdfs:seeAlso>
     </owl:Class>
     
