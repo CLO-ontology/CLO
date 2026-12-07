@@ -747,35 +747,20 @@ This is a short cut relation that represents:
     
 
 
-    <!-- http://purl.obolibrary.org/obo/CLO_0000025 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0000025">
-        <owl:equivalentClass>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0001000"/>
-                <owl:someValuesFrom>
-                    <owl:Class>
-                        <owl:intersectionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CL_0000000"/>
-                            <owl:Restriction>
-                                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
-                                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10090"/>
-                            </owl:Restriction>
-                        </owl:intersectionOf>
-                    </owl:Class>
-                </owl:someValuesFrom>
-            </owl:Restriction>
-        </owl:equivalentClass>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000019"/>
-        <obo:IAO_0000118>mouse immortal cell line</obo:IAO_0000118>
-        <rdfs:label>mouse immortal cell line cell</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/CLO_0000026 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0000026">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CLO_0000001"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CLO_0000002"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000001"/>
         <obo:IAO_0000115>a cell line that requires suspension cell cuturing.</obo:IAO_0000115>
         <obo:IAO_0000118>suspension cell line</obo:IAO_0000118>
@@ -787,6 +772,17 @@ This is a short cut relation that represents:
     <!-- http://purl.obolibrary.org/obo/CLO_0000027 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0000027">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CLO_0000001"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CLO_0000003"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000001"/>
         <obo:IAO_0000115>a cell line that is cultured through adherence cell culturing.</obo:IAO_0000115>
         <obo:IAO_0000118>adherent cell line</obo:IAO_0000118>
@@ -981,6 +977,7 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
         <obo:IAO_0000115>a immortal cell line that is dervied from mouse tissue.</obo:IAO_0000115>
         <obo:IAO_0000117>Yue Liu, Yongqun He</obo:IAO_0000117>
         <obo:IAO_0000118 xml:lang="en">immortal mouse cell line</obo:IAO_0000118>
+        <obo:IAO_0000118>mouse immortal cell line</obo:IAO_0000118>
         <rdfs:label>immortal mouse cell line cell</rdfs:label>
     </owl:Class>
     
@@ -31281,7 +31278,7 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
     <!-- http://purl.obolibrary.org/obo/CLO_0001018 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0001018">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000019"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000169"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000295"/>
@@ -31497,7 +31494,7 @@ The definition provided here establishes the &apos;scale&apos; of cell populatio
     <!-- http://purl.obolibrary.org/obo/CLO_0001027 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0001027">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000019"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000169"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000295"/>
@@ -538331,7 +538328,6 @@ https://www.atcc.org/~/media/7E031EF950594BC3B85A411AE1DC9684.ashx</rdfs:comment
     <!-- http://purl.obolibrary.org/obo/CLO_0037248 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0037248">
-        <owl:equivalentClass rdf:resource="http://purl.obolibrary.org/obo/CLO_0037263"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000042"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -538602,6 +538598,7 @@ https://www.atcc.org/~/media/7E031EF950594BC3B85A411AE1DC9684.ashx</rdfs:comment
     <!-- http://purl.obolibrary.org/obo/CLO_0037263 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0037263">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0037248"/>
         <obo:CLO_0037244 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">624396</obo:CLO_0037244>
         <obo:IAO_0000115>MCL-1 1780 is a murine leukemia cell line driven by the overexpression of Myc and MCL-1.</obo:IAO_0000115>
         <obo:IAO_0000117>BAO, YH</obo:IAO_0000117>
@@ -538708,7 +538705,7 @@ https://www.atcc.org/~/media/7E031EF950594BC3B85A411AE1DC9684.ashx</rdfs:comment
     <!-- http://purl.obolibrary.org/obo/CLO_0037270 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0037270">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000025"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000042"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/CLO_0000015"/>
@@ -541941,6 +541938,28 @@ with a s.c. K-1735 tumor.</obo:IAO_0000115>
         <rdfs:comment>Source for Synonyms:
 Zhang C, Durer S, Thandra KC, et al. Chimeric Antigen Receptor T-Cell Therapy. [Updated 2022 Oct 3]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK537294/</rdfs:comment>
         <rdfs:label xml:lang="en">CAR T-cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CLO_0040001 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CLO_0040001">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CLO_0000001"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/CLO_0000174"/>
+                        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CLO_0000008"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CLO_0000001"/>
+        <obo:IAO_0000115>A cell line cell that is in a specific cell line repository.</obo:IAO_0000115>
+        <obo:IAO_0000117>Jie Zheng</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">cell line cell by repository</rdfs:label>
     </owl:Class>
     
 
@@ -578127,9 +578146,10 @@ Zhang C, Durer S, Thandra KC, et al. Chimeric Antigen Receptor T-Cell Therapy. [
         <rdfs:label>adipose stromal cell</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CLO_0036935">
-        <obo:IAO_0000115>A heterogeneous population of fetal cells found in the amniotic fluid.</obo:IAO_0000115>
+        <obo:IAO_0000115>A heterogeneous, fetal-origin cell found suspended in amniotic fluid, shed from developing fetal tissues and membranes during pregnancy. When isolated and cultured in vitro, AFCs include epithelial, fibroblastic, and multipotent stem cell populations widely used in prenatal genetic diagnostics and regenerative medicine research.</obo:IAO_0000115>
         <obo:IAO_0000117>Jie Zheng</obo:IAO_0000117>
         <obo:IAO_0000118>AFC</obo:IAO_0000118>
+        <obo:IAO_0000119>PMID:22439040</obo:IAO_0000119>
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CLO_0036936">
         <obo:IAO_0000231 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000226"/>
